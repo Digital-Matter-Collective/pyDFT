@@ -1,0 +1,58 @@
+{
+    "fluid": {
+        "name": "Nitrogen",
+        "density":{
+            "unit": "dimensionless",
+            "value": 0.44732
+        },
+        "epsilon_ff": 94.45,
+        "sigma_ff": 3.575e-10,
+        "T": 77.4,
+        "mol_mass": {
+            "unit": "dalton",
+            "value": 28
+        }
+    },
+    "solid": {
+        "name": "Carbon",
+        "sigma_ss": 3.4e-10,
+        "epsilon_ss": 28,
+        "rho_s": 1.14e+29,
+        "delta_s": 3.35e-10
+    },
+    "calc_misc": {
+        "H_cc": 3.6e-09,
+        "num": 931,
+        "max_picard_iter": 500000,
+        "max_alpha_iter": 1000,
+        "z0": "fixed"
+    },
+    "results": {
+        "save_data": true,
+        "save_images": true,
+        "show_images": false,
+        "save_report": true,
+        "path_to_save": "result"
+    },
+    "multiprocessing": {
+        "process_number": 0,
+        "run_parameters": [
+            {
+                "name_of_variable_parameter": "num",
+                "subclass_of_variable_parameter": "calc_misc",
+                "min_value": 200,
+                "max_value": 600,
+                "type_of_spacing": "lin",
+                "num_bins": 5
+            },
+            {
+                "name_of_variable_parameter": "T",
+                "subclass_of_variable_parameter": "fluid",
+                "min_value": 77.4,
+                "max_value": 150,
+                "type_of_spacing": "log",
+                "num_bins": 2
+            }
+        ]
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "results": {
+        "save_data": true,
+        "save_images": true,
+        "show_images": false,
+        "save_report": true,
+        "path_to_save": "result"
+    },
+    "multiprocessing": {
+        "process_number": 0,
+        "configs_directory": "data/parallel_dir_test"
+            
+    }
+}

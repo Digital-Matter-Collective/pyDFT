@@ -1,0 +1,32 @@
+{
+    "fluid": {
+        "name": "carbon dioxide",
+        "T_c": 305,
+        "mol_mass": {
+            "unit": "dalton",
+            "value": 44
+        },
+        "isotherm_file": "./data/isotherm_fluid_data.csv"
+    },
+    "NM_params": {
+        "alpha": 1,
+        "gamma": 2,
+        "rho": 0.5,
+        "sigma": 0.5,
+        "calls_Max": 10000
+    },
+    "calc_misc": {
+        "e_min": 200,
+        "e_max": 300,
+        "s_min": 3,
+        "s_max": 4,
+        "r_cut": "inf"
+    },
+    "results": {
+        "save_data": true,
+        "save_images": true,
+        "show_images": true,
+        "save_report": true,
+        "path_to_save": "result"
+    }
+}

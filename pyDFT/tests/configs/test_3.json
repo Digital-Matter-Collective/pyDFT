@@ -1,0 +1,30 @@
+{
+    "fluid": {
+        "name": "Carbon Dioxide",
+        "density":{
+            "unit": "dimensionless",
+            "value": 0.1
+        },
+        "epsilon_ff": 231.04,
+        "sigma_ff": 3.61e-10,
+        "T": 273,
+        "mol_mass": {
+            "unit": "dalton",
+            "value": 28
+        }
+    },
+    "solid": {
+        "name": "Carbon",
+        "sigma_ss": 3.4e-10,
+        "epsilon_ss": 28,
+        "rho_s": 1.14e+29,
+        "delta_s": 3.35e-10
+    },
+    "calc_misc": {
+        "H_cc": 5.0e-09,
+        "num": 400,
+        "max_picard_iter": 500000,
+        "max_alpha_iter": 1000,
+        "z0": "fixed"
+    }
+}

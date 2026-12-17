@@ -1,0 +1,27 @@
+{
+    "fluid": {
+        "name": "carbon dioxide",
+        "T": 273.0,
+        "T_c": 304.0,
+        "epsilon_ff": 231.04,
+        "sigma_ff": 3.610e-10,
+        "mol_mass": {
+            "unit": "dalton",
+            "value": 44
+        },
+        "isotherm_file": "./data/carbon_dioxide273.csv"
+    },
+    "calc_misc": {
+        "r_cut": "inf",
+        "P_phtr": 3.47,
+        "rho_min": 90.75,
+        "rho_max": 928.43
+    },
+    "results": {
+        "save_data": true,
+        "save_images": true,
+        "show_images": false,
+        "save_report": true,
+        "path_to_save": "result"
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "fluid": {
+        "name": "Nitrogen",
+        "density":{
+            "unit": "dimensionless",
+            "value": 0.44732
+        },
+        "epsilon_ff": 94.45,
+        "sigma_ff": 3.575e-10,
+        "T": 77.4,
+        "mol_mass": {
+            "unit": "dalton",
+            "value": 28
+        }
+    },
+    "solid": {
+        "name": "Carbon",
+        "sigma_ss": 3.4e-10,
+        "epsilon_ss": 28,
+        "rho_s": 1.14e+29,
+        "delta_s": 3.35e-10
+    },
+    "calc_misc": {
+        "H_cc": 3.6e-09,
+        "num": 400,
+        "max_picard_iter": 500000,
+        "max_alpha_iter": 1000,
+        "z0": "fixed"
+    }
+}
